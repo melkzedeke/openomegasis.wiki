@@ -1,1 +1,0 @@
-![screenshot](http://1.bp.blogspot.com/-7E827ZT5Jk4/T2anj2kiO2I/AAAAAAAAADA/qAjWhFPc-8U/s1600/Software.png)
